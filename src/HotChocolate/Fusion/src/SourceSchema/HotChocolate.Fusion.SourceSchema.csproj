@@ -5,6 +5,10 @@
     <RootNamespace>HotChocolate.Fusion.SourceSchema</RootNamespace>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <EnableTrimAnalyzer Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</EnableTrimAnalyzer>
+  </PropertyGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\..\..\Core\src\Types\HotChocolate.Types.csproj" />
   </ItemGroup>

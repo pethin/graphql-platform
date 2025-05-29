@@ -43,6 +43,8 @@ internal static partial class TestHelper
             .. Net80.References.All,
 #elif NET9_0
             .. Net90.References.All,
+#elif NET10_0
+            .. Net100.References.All,
 #endif
             // HotChocolate.Primitives
             MetadataReference.CreateFromFile(typeof(ITypeSystemMember).Assembly.Location),

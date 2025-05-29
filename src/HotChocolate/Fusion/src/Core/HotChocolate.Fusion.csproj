@@ -4,8 +4,10 @@
     <AssemblyName>HotChocolate.Fusion</AssemblyName>
     <RootNamespace>HotChocolate.Fusion</RootNamespace>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
 
-    <!--EnableTrimAnalyzer>true</EnableTrimAnalyzer-->
+  <PropertyGroup>
+    <IsTrimmable>false</IsTrimmable>
   </PropertyGroup>
 
   <ItemGroup>

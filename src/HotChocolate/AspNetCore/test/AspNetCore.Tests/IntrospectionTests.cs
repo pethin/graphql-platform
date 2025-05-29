@@ -123,7 +123,7 @@ public class IntrospectionTests(TestServerFactory serverFactory) : ServerTestBas
                     maxAllowedOfTypeDepth: 1,
                     maxAllowedListRecursiveDepth: 1)
                 .Services
-                .AddValidation()
+                .AddValidation(schemaName: null)
                 .ConfigureValidation(b => b.Modifiers.Add(o => o.DisableDepthRule = true)));
 
         var request = new GraphQLHttpRequest(

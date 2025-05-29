@@ -6,11 +6,6 @@
     <ToolCommandName>fusion</ToolCommandName>
   </PropertyGroup>
 
-  <PropertyGroup>
-    <EnableTrimAnalyzer Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</EnableTrimAnalyzer>
-    <!--PublishAot>true</PublishAot-->
-  </PropertyGroup>
-
   <ItemGroup>
     <Using Include="HotChocolate.Fusion.CommandLine" />
     <Using Include="System.CommandLine.Parsing" />
@@ -28,7 +23,12 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Composition\HotChocolate.Fusion.Composition.csproj" />
+    <TrimmerRootAssembly Include="HotChocolate.Fusion.Composition" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Core\HotChocolate.Fusion.csproj" />
+    <TrimmerRootAssembly Include="HotChocolate.Fusion" />
   </ItemGroup>
 
 </Project>
